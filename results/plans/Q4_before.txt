@@ -1,0 +1,22 @@
+-- Ən böyük 10 sifariş
+SELECT order_id, customer_id, total_amount
+FROM orders
+ORDER BY total_amount DESC NULLS LAST, order_id
+LIMIT 10;
+
+Limit  (cost=12668.36..12669.53 rows=10 width=14) (actual time=27.484..30.129 rows=10 loops=1)
+  Buffers: shared hit=5209
+  ->  Gather Merge  (cost=12668.36..61282.79 rows=416666 width=14) (actual time=27.483..30.125 rows=10 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=5209
+        ->  Sort  (cost=11668.33..12189.17 rows=208333 width=14) (actual time=26.147..26.148 rows=9 loops=3)
+              Sort Key: total_amount DESC NULLS LAST, order_id
+              Sort Method: top-N heapsort  Memory: 25kB
+              Buffers: shared hit=5209
+              Worker 0:  Sort Method: top-N heapsort  Memory: 25kB
+              Worker 1:  Sort Method: top-N heapsort  Memory: 25kB
+              ->  Parallel Seq Scan on orders  (cost=0.00..7166.33 rows=208333 width=14) (actual time=0.005..11.673 rows=166667 loops=3)
+                    Buffers: shared hit=5083
+Planning Time: 0.040 ms
+Execution Time: 30.142 ms

@@ -1,0 +1,19 @@
+-- 3 günlük dövriyyə
+SELECT count(*) AS orders, sum(total_amount) AS revenue
+FROM orders
+WHERE order_date >= '2025-03-10' AND order_date < '2025-03-13';
+
+Finalize Aggregate  (cost=9211.01..9211.02 rows=1 width=40) (actual time=8.346..10.315 rows=1 loops=1)
+  Buffers: shared hit=5083
+  ->  Gather  (cost=9210.78..9210.99 rows=2 width=40) (actual time=8.285..10.307 rows=3 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=5083
+        ->  Partial Aggregate  (cost=8210.78..8210.79 rows=1 width=40) (actual time=6.988..6.988 rows=1 loops=3)
+              Buffers: shared hit=5083
+              ->  Parallel Seq Scan on orders  (cost=0.00..8208.00 rows=555 width=6) (actual time=4.863..6.936 rows=462 loops=3)
+                    Filter: ((order_date >= '2025-03-10 00:00:00'::timestamp without time zone) AND (order_date < '2025-03-13 00:00:00'::timestamp without time zone))
+                    Rows Removed by Filter: 166204
+                    Buffers: shared hit=5083
+Planning Time: 0.037 ms
+Execution Time: 10.331 ms

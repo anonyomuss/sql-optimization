@@ -1,0 +1,12 @@
+-- Ən böyük 10 sifariş
+SELECT order_id, customer_id, total_amount
+FROM orders
+ORDER BY total_amount DESC NULLS LAST, order_id
+LIMIT 10;
+
+Limit  (cost=0.42..1.13 rows=10 width=14) (actual time=0.003..0.006 rows=10 loops=1)
+  Buffers: shared hit=13
+  ->  Index Scan using idx_orders_amount on orders  (cost=0.42..35544.42 rows=500000 width=14) (actual time=0.003..0.005 rows=10 loops=1)
+        Buffers: shared hit=13
+Planning Time: 0.013 ms
+Execution Time: 0.009 ms

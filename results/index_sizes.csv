@@ -1,0 +1,6 @@
+index,mb
+idx_orders_status_date,26.5
+idx_orders_amount,23.6
+idx_orders_date,17.8
+idx_orders_customer,6.4
+idx_customers_email_lower,2.0

@@ -1,0 +1,22 @@
+-- Bir müştərinin sifarişləri
+SELECT order_id, order_date, total_amount, status
+FROM orders
+WHERE customer_id = 12345
+ORDER BY order_id;
+
+Gather Merge  (cost=8687.25..8688.42 rows=10 width=27) (actual time=7.847..9.939 rows=8 loops=1)
+  Workers Planned: 2
+  Workers Launched: 2
+  Buffers: shared hit=5195
+  ->  Sort  (cost=7687.22..7687.24 rows=5 width=27) (actual time=6.524..6.525 rows=3 loops=3)
+        Sort Key: order_id
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=5195
+        Worker 0:  Sort Method: quicksort  Memory: 25kB
+        Worker 1:  Sort Method: quicksort  Memory: 25kB
+        ->  Parallel Seq Scan on orders  (cost=0.00..7687.17 rows=5 width=27) (actual time=2.218..6.490 rows=3 loops=3)
+              Filter: (customer_id = 12345)
+              Rows Removed by Filter: 166664
+              Buffers: shared hit=5083
+Planning Time: 0.038 ms
+Execution Time: 9.951 ms

@@ -1,0 +1,19 @@
+-- Çatdırılmış bütün sifarişlər (~70%)
+SELECT count(*) AS orders, avg(total_amount) AS avg_amount
+FROM orders
+WHERE status = 'delivered';
+
+Finalize Aggregate  (cost=9417.09..9417.10 rows=1 width=40) (actual time=22.363..24.788 rows=1 loops=1)
+  Buffers: shared hit=5083
+  ->  Gather  (cost=9416.86..9417.07 rows=2 width=40) (actual time=22.310..24.780 rows=3 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=5083
+        ->  Partial Aggregate  (cost=8416.86..8416.87 rows=1 width=40) (actual time=21.100..21.101 rows=1 loops=3)
+              Buffers: shared hit=5083
+              ->  Parallel Seq Scan on orders  (cost=0.00..7687.17 rows=145938 width=6) (actual time=0.006..13.043 rows=116726 loops=3)
+                    Filter: (status = 'delivered'::text)
+                    Rows Removed by Filter: 49941
+                    Buffers: shared hit=5083
+Planning Time: 0.044 ms
+Execution Time: 24.804 ms

@@ -1,0 +1,42 @@
+-- E-poçta görə sifarişlər (JOIN)
+SELECT o.order_id, p.name, o.total_amount
+FROM customers c
+JOIN orders o   ON o.customer_id = c.customer_id
+JOIN products p ON p.product_id = o.product_id
+WHERE lower(c.email) = 'user12345@example.com'
+ORDER BY o.order_id;
+
+Gather Merge  (cost=10077.88..10321.03 rows=2084 width=23) (actual time=29.801..32.453 rows=8 loops=1)
+  Workers Planned: 2
+  Workers Launched: 2
+  Buffers: shared hit=6815
+  ->  Sort  (cost=9077.85..9080.46 rows=1042 width=23) (actual time=28.522..28.525 rows=3 loops=3)
+        Sort Key: o.order_id
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=6815
+        Worker 0:  Sort Method: quicksort  Memory: 25kB
+        Worker 1:  Sort Method: quicksort  Memory: 25kB
+        ->  Hash Join  (cost=1309.62..9025.62 rows=1042 width=23) (actual time=16.333..28.497 rows=3 loops=3)
+              Hash Cond: (o.product_id = p.product_id)
+              Buffers: shared hit=6743
+              ->  Hash Join  (cost=1279.12..8992.38 rows=1042 width=14) (actual time=16.134..28.295 rows=3 loops=3)
+                    Hash Cond: (o.customer_id = c.customer_id)
+                    Buffers: shared hit=6661
+                    ->  Parallel Seq Scan on orders o  (cost=0.00..7166.33 rows=208333 width=18) (actual time=0.003..8.741 rows=166667 loops=3)
+                          Buffers: shared hit=5083
+                    ->  Hash  (cost=1276.00..1276.00 rows=250 width=4) (actual time=10.265..10.265 rows=1 loops=3)
+                          Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                          Buffers: shared hit=1578
+                          ->  Seq Scan on customers c  (cost=0.00..1276.00 rows=250 width=4) (actual time=2.633..10.262 rows=1 loops=3)
+                                Filter: (lower(email) = 'user12345@example.com'::text)
+                                Rows Removed by Filter: 49999
+                                Buffers: shared hit=1578
+              ->  Hash  (cost=18.00..18.00 rows=1000 width=17) (actual time=0.177..0.177 rows=1000 loops=3)
+                    Buckets: 1024  Batches: 1  Memory Usage: 58kB
+                    Buffers: shared hit=24
+                    ->  Seq Scan on products p  (cost=0.00..18.00 rows=1000 width=17) (actual time=0.006..0.064 rows=1000 loops=3)
+                          Buffers: shared hit=24
+Planning:
+  Buffers: shared hit=12
+Planning Time: 0.150 ms
+Execution Time: 32.471 ms

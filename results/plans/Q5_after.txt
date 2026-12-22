@@ -1,0 +1,33 @@
+-- E-poçta görə sifarişlər (JOIN)
+SELECT o.order_id, p.name, o.total_amount
+FROM customers c
+JOIN orders o   ON o.customer_id = c.customer_id
+JOIN products p ON p.product_id = o.product_id
+WHERE lower(c.email) = 'user12345@example.com'
+ORDER BY o.order_id;
+
+Sort  (cost=58.74..58.77 rows=10 width=23) (actual time=0.021..0.022 rows=8 loops=1)
+  Sort Key: o.order_id
+  Sort Method: quicksort  Memory: 25kB
+  Buffers: shared hit=39
+  ->  Nested Loop  (cost=5.20..58.58 rows=10 width=23) (actual time=0.009..0.019 rows=8 loops=1)
+        Buffers: shared hit=39
+        ->  Nested Loop  (cost=4.92..55.65 rows=10 width=14) (actual time=0.008..0.012 rows=8 loops=1)
+              Buffers: shared hit=15
+              ->  Index Scan using idx_customers_email_lower on customers c  (cost=0.41..8.43 rows=1 width=4) (actual time=0.003..0.003 rows=1 loops=1)
+                    Index Cond: (lower(email) = 'user12345@example.com'::text)
+                    Buffers: shared hit=4
+              ->  Bitmap Heap Scan on orders o  (cost=4.51..47.11 rows=11 width=18) (actual time=0.004..0.007 rows=8 loops=1)
+                    Recheck Cond: (c.customer_id = customer_id)
+                    Heap Blocks: exact=8
+                    Buffers: shared hit=11
+                    ->  Bitmap Index Scan on idx_orders_customer  (cost=0.00..4.50 rows=11 width=0) (actual time=0.002..0.002 rows=8 loops=1)
+                          Index Cond: (customer_id = c.customer_id)
+                          Buffers: shared hit=3
+        ->  Index Scan using products_pkey on products p  (cost=0.28..0.29 rows=1 width=17) (actual time=0.001..0.001 rows=1 loops=8)
+              Index Cond: (product_id = o.product_id)
+              Buffers: shared hit=24
+Planning:
+  Buffers: shared hit=20
+Planning Time: 0.109 ms
+Execution Time: 0.032 ms

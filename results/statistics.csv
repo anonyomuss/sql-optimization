@@ -1,0 +1,13 @@
+göstərici,məbləğ (AZN),say (ədəd)
+say,499003.0,499003.0
+orta,260.36,1.83
+median,108.38,1.0
+standart kənarlaşma,420.44,1.13
+minimum,4.35,1.0
+maksimum,7254.15,5.0
+Q1,48.48,1.0
+Q3,287.24,2.0
+IQR,238.76,1.0
+95-ci persentil,1032.78,4.0
+asimmetriya,4.1,1.29
+"kənar qiymətlər (1.5·IQR), %",10.17,11.03

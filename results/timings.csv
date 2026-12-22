@@ -1,0 +1,601 @@
+phase,query,title,run,ms
+before,Q1,Bir müştərinin sifarişləri,1,11.904576000006273
+before,Q1,Bir müştərinin sifarişləri,2,10.811942999993107
+before,Q1,Bir müştərinin sifarişləri,3,10.277080999998134
+before,Q1,Bir müştərinin sifarişləri,4,10.106441000004907
+before,Q1,Bir müştərinin sifarişləri,5,10.433562999992319
+before,Q1,Bir müştərinin sifarişləri,6,10.256061999996291
+before,Q1,Bir müştərinin sifarişləri,7,10.346653999988575
+before,Q1,Bir müştərinin sifarişləri,8,10.483862000000954
+before,Q1,Bir müştərinin sifarişləri,9,10.444787000011502
+before,Q1,Bir müştərinin sifarişləri,10,10.609106000003976
+before,Q1,Bir müştərinin sifarişləri,11,12.60417899999311
+before,Q1,Bir müştərinin sifarişləri,12,10.74880400000211
+before,Q1,Bir müştərinin sifarişləri,13,10.74066699999321
+before,Q1,Bir müştərinin sifarişləri,14,11.04817399999547
+before,Q1,Bir müştərinin sifarişləri,15,10.419893000005231
+before,Q1,Bir müştərinin sifarişləri,16,10.767423999993753
+before,Q1,Bir müştərinin sifarişləri,17,11.468069000017067
+before,Q1,Bir müştərinin sifarişləri,18,10.730291000015768
+before,Q1,Bir müştərinin sifarişləri,19,10.673456000006354
+before,Q1,Bir müştərinin sifarişləri,20,10.301968999982591
+before,Q1,Bir müştərinin sifarişləri,21,10.555162999992262
+before,Q1,Bir müştərinin sifarişləri,22,10.273541999993085
+before,Q1,Bir müştərinin sifarişləri,23,10.680249999978741
+before,Q1,Bir müştərinin sifarişləri,24,12.60485100002029
+before,Q1,Bir müştərinin sifarişləri,25,11.15463799999361
+before,Q1,Bir müştərinin sifarişləri,26,11.003090999992082
+before,Q1,Bir müştərinin sifarişləri,27,14.350492000005488
+before,Q1,Bir müştərinin sifarişləri,28,10.502668999976095
+before,Q1,Bir müştərinin sifarişləri,29,10.443237000004046
+before,Q1,Bir müştərinin sifarişləri,30,12.889627000021164
+before,Q1,Bir müştərinin sifarişləri,31,10.556007999980466
+before,Q1,Bir müştərinin sifarişləri,32,10.668604000017012
+before,Q1,Bir müştərinin sifarişləri,33,10.020451000002595
+before,Q1,Bir müştərinin sifarişləri,34,11.932156000000305
+before,Q1,Bir müştərinin sifarişləri,35,10.462918000001764
+before,Q1,Bir müştərinin sifarişləri,36,12.364340000004859
+before,Q1,Bir müştərinin sifarişləri,37,12.065188999997645
+before,Q1,Bir müştərinin sifarişləri,38,11.558496999981571
+before,Q1,Bir müştərinin sifarişləri,39,10.365930000006074
+before,Q1,Bir müştərinin sifarişləri,40,10.164363999990655
+before,Q1,Bir müştərinin sifarişləri,41,9.90502999999876
+before,Q1,Bir müştərinin sifarişləri,42,10.168659999976626
+before,Q1,Bir müştərinin sifarişləri,43,11.210169000008818
+before,Q1,Bir müştərinin sifarişləri,44,10.337033000013207
+before,Q1,Bir müştərinin sifarişləri,45,9.972471999986965
+before,Q1,Bir müştərinin sifarişləri,46,9.858595000025616
+before,Q1,Bir müştərinin sifarişləri,47,9.917745999985073
+before,Q1,Bir müştərinin sifarişləri,48,9.896152999999686
+before,Q1,Bir müştərinin sifarişləri,49,9.977356000007376
+before,Q1,Bir müştərinin sifarişləri,50,9.93907500000546
+before,Q2,3 günlük dövriyyə,1,10.497409999999263
+before,Q2,3 günlük dövriyyə,2,10.672833999990416
+before,Q2,3 günlük dövriyyə,3,10.34837000000266
+before,Q2,3 günlük dövriyyə,4,10.862078999991809
+before,Q2,3 günlük dövriyyə,5,11.294026000001622
+before,Q2,3 günlük dövriyyə,6,10.752190000005157
+before,Q2,3 günlük dövriyyə,7,11.195606000001135
+before,Q2,3 günlük dövriyyə,8,10.636025000025029
+before,Q2,3 günlük dövriyyə,9,10.29450400000087
+before,Q2,3 günlük dövriyyə,10,10.622799999993049
+before,Q2,3 günlük dövriyyə,11,10.972804999994423
+before,Q2,3 günlük dövriyyə,12,10.990891999995256
+before,Q2,3 günlük dövriyyə,13,10.930101000013792
+before,Q2,3 günlük dövriyyə,14,10.53562999999258
+before,Q2,3 günlük dövriyyə,15,10.65793200001508
+before,Q2,3 günlük dövriyyə,16,10.888601999994307
+before,Q2,3 günlük dövriyyə,17,10.641579000008505
+before,Q2,3 günlük dövriyyə,18,10.629228999988527
+before,Q2,3 günlük dövriyyə,19,10.900817999981882
+before,Q2,3 günlük dövriyyə,20,11.122948999997107
+before,Q2,3 günlük dövriyyə,21,10.845563000003722
+before,Q2,3 günlük dövriyyə,22,10.60290299997746
+before,Q2,3 günlük dövriyyə,23,10.727706000011494
+before,Q2,3 günlük dövriyyə,24,10.471244000001434
+before,Q2,3 günlük dövriyyə,25,10.922227999998313
+before,Q2,3 günlük dövriyyə,26,10.565542999984245
+before,Q2,3 günlük dövriyyə,27,10.603389000010566
+before,Q2,3 günlük dövriyyə,28,10.274577000018326
+before,Q2,3 günlük dövriyyə,29,10.626148000000057
+before,Q2,3 günlük dövriyyə,30,10.340401999997084
+before,Q2,3 günlük dövriyyə,31,10.150511999995615
+before,Q2,3 günlük dövriyyə,32,10.724490999990621
+before,Q2,3 günlük dövriyyə,33,10.605000999987624
+before,Q2,3 günlük dövriyyə,34,10.541948999986062
+before,Q2,3 günlük dövriyyə,35,10.260712000018657
+before,Q2,3 günlük dövriyyə,36,10.318646000001763
+before,Q2,3 günlük dövriyyə,37,10.313338999992538
+before,Q2,3 günlük dövriyyə,38,10.248186000012538
+before,Q2,3 günlük dövriyyə,39,10.738770999978442
+before,Q2,3 günlük dövriyyə,40,10.54098000000181
+before,Q2,3 günlük dövriyyə,41,10.190496000006988
+before,Q2,3 günlük dövriyyə,42,10.671010000010028
+before,Q2,3 günlük dövriyyə,43,10.405525999999554
+before,Q2,3 günlük dövriyyə,44,10.528140000019448
+before,Q2,3 günlük dövriyyə,45,10.204324999989467
+before,Q2,3 günlük dövriyyə,46,10.708084999976109
+before,Q2,3 günlük dövriyyə,47,10.81759500002022
+before,Q2,3 günlük dövriyyə,48,10.529453999993166
+before,Q2,3 günlük dövriyyə,49,10.800835999987157
+before,Q2,3 günlük dövriyyə,50,12.363090000008015
+before,Q3,Bir ayda qaytarılan sifarişlər,1,12.252652000000808
+before,Q3,Bir ayda qaytarılan sifarişlər,2,11.351993999994647
+before,Q3,Bir ayda qaytarılan sifarişlər,3,12.663834000022689
+before,Q3,Bir ayda qaytarılan sifarişlər,4,11.93808799999374
+before,Q3,Bir ayda qaytarılan sifarişlər,5,11.715143000003536
+before,Q3,Bir ayda qaytarılan sifarişlər,6,11.918656999995392
+before,Q3,Bir ayda qaytarılan sifarişlər,7,12.064780000002884
+before,Q3,Bir ayda qaytarılan sifarişlər,8,11.809268000007478
+before,Q3,Bir ayda qaytarılan sifarişlər,9,11.658561000018608
+before,Q3,Bir ayda qaytarılan sifarişlər,10,12.131701000015482
+before,Q3,Bir ayda qaytarılan sifarişlər,11,11.754737000018167
+before,Q3,Bir ayda qaytarılan sifarişlər,12,11.958281999994824
+before,Q3,Bir ayda qaytarılan sifarişlər,13,11.949692999991157
+before,Q3,Bir ayda qaytarılan sifarişlər,14,12.189606999982061
+before,Q3,Bir ayda qaytarılan sifarişlər,15,11.793877999991764
+before,Q3,Bir ayda qaytarılan sifarişlər,16,12.031700999983741
+before,Q3,Bir ayda qaytarılan sifarişlər,17,11.806284000016376
+before,Q3,Bir ayda qaytarılan sifarişlər,18,11.894483000020273
+before,Q3,Bir ayda qaytarılan sifarişlər,19,11.994624999999814
+before,Q3,Bir ayda qaytarılan sifarişlər,20,11.927835000022924
+before,Q3,Bir ayda qaytarılan sifarişlər,21,11.96257300000525
+before,Q3,Bir ayda qaytarılan sifarişlər,22,11.90728799997487
+before,Q3,Bir ayda qaytarılan sifarişlər,23,11.996389999978874
+before,Q3,Bir ayda qaytarılan sifarişlər,24,11.661584999984598
+before,Q3,Bir ayda qaytarılan sifarişlər,25,11.960869000006369
+before,Q3,Bir ayda qaytarılan sifarişlər,26,11.994755999978679
+before,Q3,Bir ayda qaytarılan sifarişlər,27,11.215735999996923
+before,Q3,Bir ayda qaytarılan sifarişlər,28,11.905682999980627
+before,Q3,Bir ayda qaytarılan sifarişlər,29,12.22810799998797
+before,Q3,Bir ayda qaytarılan sifarişlər,30,12.076747000008936
+before,Q3,Bir ayda qaytarılan sifarişlər,31,11.902656000017942
+before,Q3,Bir ayda qaytarılan sifarişlər,32,11.598555999995597
+before,Q3,Bir ayda qaytarılan sifarişlər,33,11.661537000009048
+before,Q3,Bir ayda qaytarılan sifarişlər,34,11.558399999984204
+before,Q3,Bir ayda qaytarılan sifarişlər,35,11.590312999999242
+before,Q3,Bir ayda qaytarılan sifarişlər,36,11.657394999986082
+before,Q3,Bir ayda qaytarılan sifarişlər,37,11.587788999975146
+before,Q3,Bir ayda qaytarılan sifarişlər,38,11.459607000006145
+before,Q3,Bir ayda qaytarılan sifarişlər,39,11.56298899999797
+before,Q3,Bir ayda qaytarılan sifarişlər,40,11.578359999987242
+before,Q3,Bir ayda qaytarılan sifarişlər,41,11.681202000005442
+before,Q3,Bir ayda qaytarılan sifarişlər,42,11.701143999999886
+before,Q3,Bir ayda qaytarılan sifarişlər,43,11.792449000012084
+before,Q3,Bir ayda qaytarılan sifarişlər,44,12.083964999987984
+before,Q3,Bir ayda qaytarılan sifarişlər,45,12.477952000011783
+before,Q3,Bir ayda qaytarılan sifarişlər,46,11.955360999991171
+before,Q3,Bir ayda qaytarılan sifarişlər,47,11.716984999992519
+before,Q3,Bir ayda qaytarılan sifarişlər,48,11.552244000000655
+before,Q3,Bir ayda qaytarılan sifarişlər,49,11.853011999988894
+before,Q3,Bir ayda qaytarılan sifarişlər,50,13.182532999991281
+before,Q4,Ən böyük 10 sifariş,1,21.508815000004233
+before,Q4,Ən böyük 10 sifariş,2,21.582377999976643
+before,Q4,Ən böyük 10 sifariş,3,22.82725000000596
+before,Q4,Ən böyük 10 sifariş,4,22.243289000016375
+before,Q4,Ən böyük 10 sifariş,5,21.720066000000315
+before,Q4,Ən böyük 10 sifariş,6,21.59839500001226
+before,Q4,Ən böyük 10 sifariş,7,21.64516700000263
+before,Q4,Ən böyük 10 sifariş,8,21.620627000004333
+before,Q4,Ən böyük 10 sifariş,9,21.685528000006116
+before,Q4,Ən böyük 10 sifariş,10,22.215096999985917
+before,Q4,Ən böyük 10 sifariş,11,21.986838999993097
+before,Q4,Ən böyük 10 sifariş,12,21.224138000007997
+before,Q4,Ən böyük 10 sifariş,13,21.352110999998786
+before,Q4,Ən böyük 10 sifariş,14,22.069665000003624
+before,Q4,Ən böyük 10 sifariş,15,21.502345999977024
+before,Q4,Ən böyük 10 sifariş,16,21.6126939999981
+before,Q4,Ən böyük 10 sifariş,17,21.42494299999953
+before,Q4,Ən böyük 10 sifariş,18,21.525786000012204
+before,Q4,Ən böyük 10 sifariş,19,21.972075999997287
+before,Q4,Ən böyük 10 sifariş,20,21.65898499998775
+before,Q4,Ən böyük 10 sifariş,21,22.151853999986315
+before,Q4,Ən böyük 10 sifariş,22,22.295529999979635
+before,Q4,Ən böyük 10 sifariş,23,22.02976299997772
+before,Q4,Ən böyük 10 sifariş,24,21.99164500001416
+before,Q4,Ən böyük 10 sifariş,25,22.205917000007958
+before,Q4,Ən böyük 10 sifariş,26,21.809627999999748
+before,Q4,Ən böyük 10 sifariş,27,21.806587000014588
+before,Q4,Ən böyük 10 sifariş,28,21.42241999999328
+before,Q4,Ən böyük 10 sifariş,29,21.438255999981948
+before,Q4,Ən böyük 10 sifariş,30,21.25411700001223
+before,Q4,Ən böyük 10 sifariş,31,21.13643399999887
+before,Q4,Ən böyük 10 sifariş,32,20.66535199998043
+before,Q4,Ən böyük 10 sifariş,33,21.318541999988838
+before,Q4,Ən böyük 10 sifariş,34,21.404968000013014
+before,Q4,Ən böyük 10 sifariş,35,21.421025999984522
+before,Q4,Ən böyük 10 sifariş,36,21.30580599998666
+before,Q4,Ən böyük 10 sifariş,37,21.382525000007035
+before,Q4,Ən böyük 10 sifariş,38,21.431943999999703
+before,Q4,Ən böyük 10 sifariş,39,21.370678000010912
+before,Q4,Ən böyük 10 sifariş,40,21.369425999978375
+before,Q4,Ən böyük 10 sifariş,41,21.05069999998932
+before,Q4,Ən böyük 10 sifariş,42,21.07848400001444
+before,Q4,Ən böyük 10 sifariş,43,21.00876599999424
+before,Q4,Ən böyük 10 sifariş,44,21.064351999996234
+before,Q4,Ən böyük 10 sifariş,45,21.172615000011774
+before,Q4,Ən böyük 10 sifariş,46,21.037943000010273
+before,Q4,Ən böyük 10 sifariş,47,21.178987000013194
+before,Q4,Ən böyük 10 sifariş,48,21.197812999986354
+before,Q4,Ən böyük 10 sifariş,49,21.124995000008084
+before,Q4,Ən böyük 10 sifariş,50,21.223163999991357
+before,Q5,E-poçta görə sifarişlər (JOIN),1,21.981847000006383
+before,Q5,E-poçta görə sifarişlər (JOIN),2,21.819781999994348
+before,Q5,E-poçta görə sifarişlər (JOIN),3,21.936210000006895
+before,Q5,E-poçta görə sifarişlər (JOIN),4,22.12542300000564
+before,Q5,E-poçta görə sifarişlər (JOIN),5,22.066564999988714
+before,Q5,E-poçta görə sifarişlər (JOIN),6,22.317517999994152
+before,Q5,E-poçta görə sifarişlər (JOIN),7,22.84498500000609
+before,Q5,E-poçta görə sifarişlər (JOIN),8,22.07141400000978
+before,Q5,E-poçta görə sifarişlər (JOIN),9,21.856270000000677
+before,Q5,E-poçta görə sifarişlər (JOIN),10,21.805080999996562
+before,Q5,E-poçta görə sifarişlər (JOIN),11,22.05312299997786
+before,Q5,E-poçta görə sifarişlər (JOIN),12,21.797141000007514
+before,Q5,E-poçta görə sifarişlər (JOIN),13,21.973755999994182
+before,Q5,E-poçta görə sifarişlər (JOIN),14,22.65242800001488
+before,Q5,E-poçta görə sifarişlər (JOIN),15,22.66092099998218
+before,Q5,E-poçta görə sifarişlər (JOIN),16,23.74820400001454
+before,Q5,E-poçta görə sifarişlər (JOIN),17,22.113532000020086
+before,Q5,E-poçta görə sifarişlər (JOIN),18,22.142682999998442
+before,Q5,E-poçta görə sifarişlər (JOIN),19,22.263360000010834
+before,Q5,E-poçta görə sifarişlər (JOIN),20,22.108946000003016
+before,Q5,E-poçta görə sifarişlər (JOIN),21,22.033919999984164
+before,Q5,E-poçta görə sifarişlər (JOIN),22,21.999183999980687
+before,Q5,E-poçta görə sifarişlər (JOIN),23,21.80642700000135
+before,Q5,E-poçta görə sifarişlər (JOIN),24,21.839577000008603
+before,Q5,E-poçta görə sifarişlər (JOIN),25,22.341925999995738
+before,Q5,E-poçta görə sifarişlər (JOIN),26,22.033207999982096
+before,Q5,E-poçta görə sifarişlər (JOIN),27,21.889559999976882
+before,Q5,E-poçta görə sifarişlər (JOIN),28,24.358609999978853
+before,Q5,E-poçta görə sifarişlər (JOIN),29,22.25145900001735
+before,Q5,E-poçta görə sifarişlər (JOIN),30,21.9225159999894
+before,Q5,E-poçta görə sifarişlər (JOIN),31,22.04441699998938
+before,Q5,E-poçta görə sifarişlər (JOIN),32,21.5293570000199
+before,Q5,E-poçta görə sifarişlər (JOIN),33,22.179452000017363
+before,Q5,E-poçta görə sifarişlər (JOIN),34,21.8567789999895
+before,Q5,E-poçta görə sifarişlər (JOIN),35,21.858178000002226
+before,Q5,E-poçta görə sifarişlər (JOIN),36,21.9735910000054
+before,Q5,E-poçta görə sifarişlər (JOIN),37,22.099308999997902
+before,Q5,E-poçta görə sifarişlər (JOIN),38,22.125582999990456
+before,Q5,E-poçta görə sifarişlər (JOIN),39,21.566505999999208
+before,Q5,E-poçta görə sifarişlər (JOIN),40,22.135604999988345
+before,Q5,E-poçta görə sifarişlər (JOIN),41,21.994877999986784
+before,Q5,E-poçta görə sifarişlər (JOIN),42,21.765655999985256
+before,Q5,E-poçta görə sifarişlər (JOIN),43,21.995783999983587
+before,Q5,E-poçta görə sifarişlər (JOIN),44,21.915172999996457
+before,Q5,E-poçta görə sifarişlər (JOIN),45,22.118283999986943
+before,Q5,E-poçta görə sifarişlər (JOIN),46,22.173705000000155
+before,Q5,E-poçta görə sifarişlər (JOIN),47,22.039164999995364
+before,Q5,E-poçta görə sifarişlər (JOIN),48,21.74579799998355
+before,Q5,E-poçta görə sifarişlər (JOIN),49,21.833681000003935
+before,Q5,E-poçta görə sifarişlər (JOIN),50,21.93864400001644
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),1,17.66259400000081
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),2,17.711722999990798
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),3,17.769563000001654
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),4,17.890413999992916
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),5,18.858766000022342
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),6,17.282590999997183
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),7,18.79418200002192
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),8,17.962834000002204
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),9,19.071381000003385
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),10,19.74193700002047
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),11,18.023750999986987
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),12,20.405646000000388
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),13,18.88884199999552
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),14,18.39925899997752
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),15,17.229423000003408
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),16,17.989936000020634
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),17,17.70059100002186
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),18,17.64735000000428
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),19,18.90137999998842
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),20,19.47732499999688
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),21,18.92101100000332
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),22,19.60576799999103
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),23,18.137509000013097
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),24,17.84471000001986
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),25,17.82892200000674
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),26,17.177516000003834
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),27,17.489987999994128
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),28,17.974274000010837
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),29,17.34008200000403
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),30,17.782377999992605
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),31,17.70983599999454
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),32,17.727269999994633
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),33,17.785680999992337
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),34,17.667177999982187
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),35,19.807024000016327
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),36,17.265541999989864
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),37,17.403150999996342
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),38,18.09606700001609
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),39,17.627486000009185
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),40,17.727489999998625
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),41,17.601736999978357
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),42,17.763613999989047
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),43,17.72527700001092
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),44,17.952466999986427
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),45,17.47562299999572
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),46,17.790117999993527
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),47,17.329246999992165
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),48,25.281086999996205
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),49,20.235031999987996
+before,Q6,Çatdırılmış bütün sifarişlər (~70%),50,17.602148999998235
+after,Q1,Bir müştərinin sifarişləri,1,0.1473509999811995
+after,Q1,Bir müştərinin sifarişləri,2,0.10394200000973797
+after,Q1,Bir müştərinin sifarişləri,3,0.09974599998940903
+after,Q1,Bir müştərinin sifarişləri,4,0.0987519999853248
+after,Q1,Bir müştərinin sifarişləri,5,0.09844799998859344
+after,Q1,Bir müştərinin sifarişləri,6,0.1005449999809116
+after,Q1,Bir müştərinin sifarişləri,7,0.09958100000062586
+after,Q1,Bir müştərinin sifarişləri,8,0.0983980000057727
+after,Q1,Bir müştərinin sifarişləri,9,0.12398699999494056
+after,Q1,Bir müştərinin sifarişləri,10,0.10090200001400262
+after,Q1,Bir müştərinin sifarişləri,11,0.10331599997925878
+after,Q1,Bir müştərinin sifarişləri,12,0.09851200002231053
+after,Q1,Bir müştərinin sifarişləri,13,0.09718800001223826
+after,Q1,Bir müştərinin sifarişləri,14,0.09774199997991673
+after,Q1,Bir müştərinin sifarişləri,15,0.09820400001103735
+after,Q1,Bir müştərinin sifarişləri,16,0.09957999998277955
+after,Q1,Bir müştərinin sifarişləri,17,0.09751400000368449
+after,Q1,Bir müştərinin sifarişləri,18,0.10037800001327923
+after,Q1,Bir müştərinin sifarişləri,19,0.11863099999231963
+after,Q1,Bir müştərinin sifarişləri,20,0.09847699999454562
+after,Q1,Bir müştərinin sifarişləri,21,0.09807600000044658
+after,Q1,Bir müştərinin sifarişləri,22,0.09806499997466744
+after,Q1,Bir müştərinin sifarişləri,23,0.09808900000507492
+after,Q1,Bir müştərinin sifarişləri,24,0.09729399999969246
+after,Q1,Bir müştərinin sifarişləri,25,0.09873900000911817
+after,Q1,Bir müştərinin sifarişləri,26,0.09802499999977954
+after,Q1,Bir müştərinin sifarişləri,27,0.09945799999400151
+after,Q1,Bir müştərinin sifarişləri,28,0.09917799999925592
+after,Q1,Bir müştərinin sifarişləri,29,0.1485060000163685
+after,Q1,Bir müştərinin sifarişləri,30,0.10095700000078978
+after,Q1,Bir müştərinin sifarişləri,31,0.09900799997808463
+after,Q1,Bir müştərinin sifarişləri,32,0.09938099998407779
+after,Q1,Bir müştərinin sifarişləri,33,0.09908399999858375
+after,Q1,Bir müştərinin sifarişləri,34,0.09872200001836973
+after,Q1,Bir müştərinin sifarişləri,35,0.09810900002094058
+after,Q1,Bir müştərinin sifarişləri,36,0.09783800001628151
+after,Q1,Bir müştərinin sifarişləri,37,0.09837600001105784
+after,Q1,Bir müştərinin sifarişləri,38,0.10843800001225645
+after,Q1,Bir müştərinin sifarişləri,39,0.10181700000089222
+after,Q1,Bir müştərinin sifarişləri,40,0.10000000000331966
+after,Q1,Bir müştərinin sifarişləri,41,0.09818299997732538
+after,Q1,Bir müştərinin sifarişləri,42,0.09817700001235607
+after,Q1,Bir müştərinin sifarişləri,43,0.10029399999211819
+after,Q1,Bir müştərinin sifarişləri,44,0.09862900000712216
+after,Q1,Bir müştərinin sifarişləri,45,0.09756500000435153
+after,Q1,Bir müştərinin sifarişləri,46,0.09807099999648017
+after,Q1,Bir müştərinin sifarişləri,47,0.09872699999391443
+after,Q1,Bir müştərinin sifarişləri,48,0.11682199999540899
+after,Q1,Bir müştərinin sifarişləri,49,0.10093799997434871
+after,Q1,Bir müştərinin sifarişləri,50,0.09734799999705501
+after,Q2,3 günlük dövriyyə,1,0.3051150000032976
+after,Q2,3 günlük dövriyyə,2,0.2680510000061531
+after,Q2,3 günlük dövriyyə,3,0.22590500000774227
+after,Q2,3 günlük dövriyyə,4,0.2114949999736382
+after,Q2,3 günlük dövriyyə,5,0.20609599999943384
+after,Q2,3 günlük dövriyyə,6,0.22696400000654648
+after,Q2,3 günlük dövriyyə,7,0.20879999999579013
+after,Q2,3 günlük dövriyyə,8,0.20628100000408267
+after,Q2,3 günlük dövriyyə,9,0.20560099997624093
+after,Q2,3 günlük dövriyyə,10,0.20455300000321586
+after,Q2,3 günlük dövriyyə,11,0.23554399999170528
+after,Q2,3 günlük dövriyyə,12,0.20866600002023006
+after,Q2,3 günlük dövriyyə,13,0.20825400000035188
+after,Q2,3 günlük dövriyyə,14,0.20485600001052262
+after,Q2,3 günlük dövriyyə,15,0.26320999998574734
+after,Q2,3 günlük dövriyyə,16,0.2102699999966262
+after,Q2,3 günlük dövriyyə,17,0.2080879999937224
+after,Q2,3 günlük dövriyyə,18,0.20662199997900643
+after,Q2,3 günlük dövriyyə,19,0.20791899999039742
+after,Q2,3 günlük dövriyyə,20,0.2296129999876939
+after,Q2,3 günlük dövriyyə,21,0.20767400002341674
+after,Q2,3 günlük dövriyyə,22,0.2068560000054731
+after,Q2,3 günlük dövriyyə,23,0.2058350000027076
+after,Q2,3 günlük dövriyyə,24,0.22218000000862048
+after,Q2,3 günlük dövriyyə,25,0.2095990000157144
+after,Q2,3 günlük dövriyyə,26,0.20581399999741734
+after,Q2,3 günlük dövriyyə,27,0.20564399997624605
+after,Q2,3 günlük dövriyyə,28,0.20317999999974745
+after,Q2,3 günlük dövriyyə,29,0.2248280000003433
+after,Q2,3 günlük dövriyyə,30,0.20767399999499503
+after,Q2,3 günlük dövriyyə,31,0.2054839999914293
+after,Q2,3 günlük dövriyyə,32,0.2055880000000343
+after,Q2,3 günlük dövriyyə,33,0.20483099999069054
+after,Q2,3 günlük dövriyyə,34,0.272617000007358
+after,Q2,3 günlük dövriyyə,35,0.22355100000481798
+after,Q2,3 günlük dövriyyə,36,0.4325600000072427
+after,Q2,3 günlük dövriyyə,37,0.30703400000220427
+after,Q2,3 günlük dövriyyə,38,0.2642090000222197
+after,Q2,3 günlük dövriyyə,39,0.25547399999936715
+after,Q2,3 günlük dövriyyə,40,0.28377999998951964
+after,Q2,3 günlük dövriyyə,41,0.42055300002630247
+after,Q2,3 günlük dövriyyə,42,0.2646400000116955
+after,Q2,3 günlük dövriyyə,43,0.23525799997514696
+after,Q2,3 günlük dövriyyə,44,0.2572239999949488
+after,Q2,3 günlük dövriyyə,45,0.27800899999874673
+after,Q2,3 günlük dövriyyə,46,0.23157199998991018
+after,Q2,3 günlük dövriyyə,47,0.4123459999902934
+after,Q2,3 günlük dövriyyə,48,0.29803099999980986
+after,Q2,3 günlük dövriyyə,49,0.25036700000669043
+after,Q2,3 günlük dövriyyə,50,0.22962799999959316
+after,Q3,Bir ayda qaytarılan sifarişlər,1,0.23004299998774513
+after,Q3,Bir ayda qaytarılan sifarişlər,2,0.2250049999759085
+after,Q3,Bir ayda qaytarılan sifarişlər,3,0.28498599999693397
+after,Q3,Bir ayda qaytarılan sifarişlər,4,0.23406400001135808
+after,Q3,Bir ayda qaytarılan sifarişlər,5,0.22562000000903026
+after,Q3,Bir ayda qaytarılan sifarişlər,6,0.23374100001660736
+after,Q3,Bir ayda qaytarılan sifarişlər,7,0.23192300000118848
+after,Q3,Bir ayda qaytarılan sifarişlər,8,0.21379599999704624
+after,Q3,Bir ayda qaytarılan sifarişlər,9,0.20664999999553402
+after,Q3,Bir ayda qaytarılan sifarişlər,10,0.20849800000632968
+after,Q3,Bir ayda qaytarılan sifarişlər,11,0.21745300000475254
+after,Q3,Bir ayda qaytarılan sifarişlər,12,0.21080900000924885
+after,Q3,Bir ayda qaytarılan sifarişlər,13,0.2102669999999307
+after,Q3,Bir ayda qaytarılan sifarişlər,14,0.2072030000022096
+after,Q3,Bir ayda qaytarılan sifarişlər,15,0.2077350000035949
+after,Q3,Bir ayda qaytarılan sifarişlər,16,0.22832300001596195
+after,Q3,Bir ayda qaytarılan sifarişlər,17,0.2147290000209523
+after,Q3,Bir ayda qaytarılan sifarişlər,18,0.2075909999916803
+after,Q3,Bir ayda qaytarılan sifarişlər,19,0.20444300000121984
+after,Q3,Bir ayda qaytarılan sifarişlər,20,0.2035889999945084
+after,Q3,Bir ayda qaytarılan sifarişlər,21,0.277990999990152
+after,Q3,Bir ayda qaytarılan sifarişlər,22,0.23078300000634044
+after,Q3,Bir ayda qaytarılan sifarişlər,23,0.20967999998333653
+after,Q3,Bir ayda qaytarılan sifarişlər,24,0.20722900001146627
+after,Q3,Bir ayda qaytarılan sifarişlər,25,0.2271760000098766
+after,Q3,Bir ayda qaytarılan sifarişlər,26,0.2103300000158015
+after,Q3,Bir ayda qaytarılan sifarişlər,27,0.21105499999407584
+after,Q3,Bir ayda qaytarılan sifarişlər,28,0.20754100000885956
+after,Q3,Bir ayda qaytarılan sifarişlər,29,0.36923300001490134
+after,Q3,Bir ayda qaytarılan sifarişlər,30,0.2587170000083461
+after,Q3,Bir ayda qaytarılan sifarişlər,31,0.22645999999326705
+after,Q3,Bir ayda qaytarılan sifarişlər,32,0.21918199999504395
+after,Q3,Bir ayda qaytarılan sifarişlər,33,0.22310800000013842
+after,Q3,Bir ayda qaytarılan sifarişlər,34,0.21599000001515378
+after,Q3,Bir ayda qaytarılan sifarişlər,35,0.2106919999960155
+after,Q3,Bir ayda qaytarılan sifarişlər,36,0.2060499999743115
+after,Q3,Bir ayda qaytarılan sifarişlər,37,0.20696600000746912
+after,Q3,Bir ayda qaytarılan sifarişlər,38,0.2574979999963034
+after,Q3,Bir ayda qaytarılan sifarişlər,39,0.21826100001476334
+after,Q3,Bir ayda qaytarılan sifarişlər,40,0.21119400000202404
+after,Q3,Bir ayda qaytarılan sifarişlər,41,0.20732400000156304
+after,Q3,Bir ayda qaytarılan sifarişlər,42,0.2112150000073143
+after,Q3,Bir ayda qaytarılan sifarişlər,43,0.23029700000165576
+after,Q3,Bir ayda qaytarılan sifarişlər,44,0.20848900001624315
+after,Q3,Bir ayda qaytarılan sifarişlər,45,0.21059599998807244
+after,Q3,Bir ayda qaytarılan sifarişlər,46,0.20584300000336953
+after,Q3,Bir ayda qaytarılan sifarişlər,47,0.2321759999972528
+after,Q3,Bir ayda qaytarılan sifarişlər,48,0.21137699999940196
+after,Q3,Bir ayda qaytarılan sifarişlər,49,0.2095959999905972
+after,Q3,Bir ayda qaytarılan sifarişlər,50,0.2070660000015323
+after,Q4,Ən böyük 10 sifariş,1,0.08192900000381087
+after,Q4,Ən böyük 10 sifariş,2,0.08078100000830091
+after,Q4,Ən böyük 10 sifariş,3,0.08237000000121952
+after,Q4,Ən böyük 10 sifariş,4,0.08111400001098446
+after,Q4,Ən böyük 10 sifariş,5,0.08113699999512392
+after,Q4,Ən böyük 10 sifariş,6,0.10240900002145281
+after,Q4,Ən böyük 10 sifariş,7,0.08191799997803173
+after,Q4,Ən böyük 10 sifariş,8,0.07995999999366177
+after,Q4,Ən böyük 10 sifariş,9,0.08107700000437035
+after,Q4,Ən böyük 10 sifariş,10,0.08102299997858609
+after,Q4,Ən böyük 10 sifariş,11,0.08099900000502203
+after,Q4,Ən böyük 10 sifariş,12,0.07963699999891105
+after,Q4,Ən böyük 10 sifariş,13,0.08077399999706358
+after,Q4,Ən böyük 10 sifariş,14,0.08073999998714498
+after,Q4,Ən böyük 10 sifariş,15,0.08187400001702372
+after,Q4,Ən böyük 10 sifariş,16,0.08239800001774711
+after,Q4,Ən böyük 10 sifariş,17,0.08041399999569876
+after,Q4,Ən böyük 10 sifariş,18,0.10913500000242493
+after,Q4,Ən böyük 10 sifariş,19,0.08090800000104537
+after,Q4,Ən böyük 10 sifariş,20,0.08050400001025082
+after,Q4,Ən böyük 10 sifariş,21,0.08055000000695145
+after,Q4,Ən böyük 10 sifariş,22,0.15337599998588303
+after,Q4,Ən böyük 10 sifariş,23,0.08931300001790987
+after,Q4,Ən böyük 10 sifariş,24,0.08165399998460998
+after,Q4,Ən böyük 10 sifariş,25,0.0807440000016868
+after,Q4,Ən böyük 10 sifariş,26,0.08168599998725767
+after,Q4,Ən böyük 10 sifariş,27,0.13327499999604697
+after,Q4,Ən böyük 10 sifariş,28,0.10908200002290869
+after,Q4,Ən böyük 10 sifariş,29,0.08470200000942896
+after,Q4,Ən böyük 10 sifariş,30,0.08141500001102031
+after,Q4,Ən böyük 10 sifariş,31,0.08140500000308748
+after,Q4,Ən böyük 10 sifariş,32,0.08899700000597477
+after,Q4,Ən böyük 10 sifariş,33,0.08084199998847907
+after,Q4,Ən böyük 10 sifariş,34,0.080110999988392
+after,Q4,Ən böyük 10 sifariş,35,0.0804990000062844
+after,Q4,Ən böyük 10 sifariş,36,0.08938199999874996
+after,Q4,Ən böyük 10 sifariş,37,0.08196999999654508
+after,Q4,Ən böyük 10 sifariş,38,0.08112199998322467
+after,Q4,Ən böyük 10 sifariş,39,0.08160400000178925
+after,Q4,Ən böyük 10 sifariş,40,0.11368299999503506
+after,Q4,Ən böyük 10 sifariş,41,0.07297999999877902
+after,Q4,Ən böyük 10 sifariş,42,0.13105099998256264
+after,Q4,Ən böyük 10 sifariş,43,0.0902740000015001
+after,Q4,Ən böyük 10 sifariş,44,0.08693299997730719
+after,Q4,Ən böyük 10 sifariş,45,0.08723199999849385
+after,Q4,Ən böyük 10 sifariş,46,0.09872499998664352
+after,Q4,Ən böyük 10 sifariş,47,0.08704200001830031
+after,Q4,Ən böyük 10 sifariş,48,0.08748199999786266
+after,Q4,Ən böyük 10 sifariş,49,0.08750099999588201
+after,Q4,Ən böyük 10 sifariş,50,0.09640600001148414
+after,Q5,E-poçta görə sifarişlər (JOIN),1,0.2354760000002898
+after,Q5,E-poçta görə sifarişlər (JOIN),2,0.20819799999571842
+after,Q5,E-poçta görə sifarişlər (JOIN),3,0.2018939999857139
+after,Q5,E-poçta görə sifarişlər (JOIN),4,0.30013400001394075
+after,Q5,E-poçta görə sifarişlər (JOIN),5,0.24685299999305244
+after,Q5,E-poçta görə sifarişlər (JOIN),6,0.2055519999828448
+after,Q5,E-poçta görə sifarişlər (JOIN),7,0.19800299997996262
+after,Q5,E-poçta görə sifarişlər (JOIN),8,0.22916400001804504
+after,Q5,E-poçta görə sifarişlər (JOIN),9,0.20278800002415664
+after,Q5,E-poçta görə sifarişlər (JOIN),10,0.1951090000034128
+after,Q5,E-poçta görə sifarişlər (JOIN),11,0.19550799999024093
+after,Q5,E-poçta görə sifarişlər (JOIN),12,0.19612099998767007
+after,Q5,E-poçta görə sifarişlər (JOIN),13,0.5017759999930149
+after,Q5,E-poçta görə sifarişlər (JOIN),14,0.2753630000142948
+after,Q5,E-poçta görə sifarişlər (JOIN),15,0.2197290000083285
+after,Q5,E-poçta görə sifarişlər (JOIN),16,0.233891000021913
+after,Q5,E-poçta görə sifarişlər (JOIN),17,0.206009000009999
+after,Q5,E-poçta görə sifarişlər (JOIN),18,0.19962600001122155
+after,Q5,E-poçta görə sifarişlər (JOIN),19,0.1936639999939871
+after,Q5,E-poçta görə sifarişlər (JOIN),20,0.19415200000594268
+after,Q5,E-poçta görə sifarişlər (JOIN),21,0.27229199997691467
+after,Q5,E-poçta görə sifarişlər (JOIN),22,0.21676199997955337
+after,Q5,E-poçta görə sifarişlər (JOIN),23,0.19965499998875202
+after,Q5,E-poçta görə sifarişlər (JOIN),24,0.20193899999298992
+after,Q5,E-poçta görə sifarişlər (JOIN),25,0.22309400000608548
+after,Q5,E-poçta görə sifarişlər (JOIN),26,0.20630599999549304
+after,Q5,E-poçta görə sifarişlər (JOIN),27,0.1989060000084919
+after,Q5,E-poçta görə sifarişlər (JOIN),28,0.19203100001163875
+after,Q5,E-poçta görə sifarişlər (JOIN),29,0.19206199999644014
+after,Q5,E-poçta görə sifarişlər (JOIN),30,0.2095970000084435
+after,Q5,E-poçta görə sifarişlər (JOIN),31,0.2108619999887651
+after,Q5,E-poçta görə sifarişlər (JOIN),32,0.28441599999950995
+after,Q5,E-poçta görə sifarişlər (JOIN),33,0.21931500000960114
+after,Q5,E-poçta görə sifarişlər (JOIN),34,0.20159499999294894
+after,Q5,E-poçta görə sifarişlər (JOIN),35,0.22811100001263185
+after,Q5,E-poçta görə sifarişlər (JOIN),36,0.19520500001135588
+after,Q5,E-poçta görə sifarişlər (JOIN),37,0.19679700000097
+after,Q5,E-poçta görə sifarişlər (JOIN),38,0.19463600000335646
+after,Q5,E-poçta görə sifarişlər (JOIN),39,0.19625799998834736
+after,Q5,E-poçta görə sifarişlər (JOIN),40,0.2724320000027092
+after,Q5,E-poçta görə sifarişlər (JOIN),41,0.21683299999608607
+after,Q5,E-poçta görə sifarişlər (JOIN),42,0.19550500002196713
+after,Q5,E-poçta görə sifarişlər (JOIN),43,0.19269000000576852
+after,Q5,E-poçta görə sifarişlər (JOIN),44,0.21794500000282824
+after,Q5,E-poçta görə sifarişlər (JOIN),45,0.19749300000171388
+after,Q5,E-poçta görə sifarişlər (JOIN),46,0.19678099999964616
+after,Q5,E-poçta görə sifarişlər (JOIN),47,0.1906079999969279
+after,Q5,E-poçta görə sifarişlər (JOIN),48,0.1928550000229734
+after,Q5,E-poçta görə sifarişlər (JOIN),49,0.218708000005563
+after,Q5,E-poçta görə sifarişlər (JOIN),50,0.1999630000000252
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),1,17.570089999992433
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),2,18.11749399999485
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),3,17.23538899997834
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),4,17.41687800000591
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),5,17.543918000001213
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),6,17.048930000015616
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),7,17.352367000000868
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),8,17.190115000005335
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),9,17.423331999992797
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),10,17.183837000004587
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),11,17.12286399998675
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),12,17.054668000014317
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),13,17.39571800001727
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),14,18.47553399997537
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),15,17.098729999986517
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),16,17.351227999995444
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),17,17.0652199999779
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),18,17.06356599999026
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),19,17.49853999999118
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),20,17.032072999995762
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),21,17.333672000006572
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),22,17.491331999991644
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),23,17.12624900000037
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),24,17.82030199998985
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),25,17.510740999995278
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),26,17.402621000002227
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),27,17.190403000000742
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),28,17.395526999990807
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),29,17.47582300001227
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),30,17.11653000000979
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),31,17.247365999992326
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),32,17.15718600001992
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),33,17.326932000003126
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),34,17.313430999990942
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),35,17.576251999997794
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),36,17.358053000009477
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),37,17.186616000003596
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),38,17.144458000018403
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),39,16.979023000004645
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),40,17.19722500001808
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),41,17.27384800000209
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),42,17.27354999999875
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),43,17.288920999988022
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),44,17.302006999983632
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),45,16.974297999979626
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),46,17.55089300002055
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),47,16.894465999996555
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),48,17.227310000009766
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),49,17.265355000006366
+after,Q6,Çatdırılmış bütün sifarişlər (~70%),50,16.97798099999659

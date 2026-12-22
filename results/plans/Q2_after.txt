@@ -1,0 +1,13 @@
+-- 3 günlük dövriyyə
+SELECT count(*) AS orders, sum(total_amount) AS revenue
+FROM orders
+WHERE order_date >= '2025-03-10' AND order_date < '2025-03-13';
+
+Aggregate  (cost=57.35..57.36 rows=1 width=40) (actual time=0.195..0.196 rows=1 loops=1)
+  Buffers: shared hit=9
+  ->  Index Only Scan using idx_orders_date on orders  (cost=0.42..50.76 rows=1317 width=6) (actual time=0.006..0.100 rows=1387 loops=1)
+        Index Cond: ((order_date >= '2025-03-10 00:00:00'::timestamp without time zone) AND (order_date < '2025-03-13 00:00:00'::timestamp without time zone))
+        Heap Fetches: 0
+        Buffers: shared hit=9
+Planning Time: 0.024 ms
+Execution Time: 0.201 ms

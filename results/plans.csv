@@ -1,0 +1,13 @@
+phase,query,scan,buffers,planner_cost,server_ms
+before,Q1,Parallel Seq Scan (orders),5195,8688.42,10.098
+before,Q2,Parallel Seq Scan (orders),5083,9211.02,12.016
+before,Q3,Parallel Seq Scan (orders),5195,9793.91,11.292
+before,Q4,Parallel Seq Scan (orders),5209,12669.53,29.807
+before,Q5,Parallel Seq Scan (orders); Seq Scan (customers); Seq Scan (products),6815,10321.03,32.361
+before,Q6,Parallel Seq Scan (orders),5083,9417.1,25.176
+after,Q1,Bitmap Heap Scan (orders); Bitmap Index Scan (idx_orders_customer),11,47.33,0.015
+after,Q2,Index Only Scan (idx_orders_date),9,57.36,0.223
+after,Q3,Index Only Scan (idx_orders_status_date),6,36.11,0.161
+after,Q4,Index Scan (idx_orders_amount),13,1.13,0.01
+after,Q5,Index Scan (idx_customers_email_lower); Bitmap Heap Scan (orders); Bitmap Index Scan (idx_orders_customer); Index Scan (products_pkey),39,58.77,0.031
+after,Q6,Parallel Seq Scan (orders),5083,9421.75,23.989
